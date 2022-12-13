@@ -1,1 +1,0 @@
-The machine in the video folds cloths by using conveyor belts and forks that help the clothes to stay in place, when the forks press the cloth is folded from both the sides using motorized rods.After folding, the cloth is then pushed through a passage below where the clothes are stored in a box or basket.
