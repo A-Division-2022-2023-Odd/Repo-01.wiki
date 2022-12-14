@@ -1,0 +1,1 @@
+The machine uses conveyor belt to move cloth and forks like structures which holds the cloth in place by pressing on them. Eventually,motorized rods folds the cloth vertically from both the sides and then another fork pushes the cloth down through a thin sloth which folds the cloth horizontally and then the  folded cloth is stored in the box below .
