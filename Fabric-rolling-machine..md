@@ -1,0 +1,1 @@
+The machine rolls the fabric using motorized Rods that roll the fabric when attached to it .These types of machines are good to fold clothes which have wider length.The machine can also fold the fabric in z-filds, N-folds,gate -folds etc. 
