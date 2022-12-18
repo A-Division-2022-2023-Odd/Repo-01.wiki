@@ -1,4 +1,4 @@
-|Sl No.|Idea|Link|Working Principle|Components|TM|
+|SI.No.|Idea|Link|Working Principle|Components|TM|
 |------|----|----|-----------------|----------|--|
 |1.|Conveyor belt Cloth folding machine|https://youtu.be/UF1uZzqpyNI|Motor Principle|Conveyor belts and blades|01|
 |2.|Rack and Pinion Cloth folding machine|https://youtu.be/XVze-bjnCn4|Fleming's Right Hand Rule|Rack and pinions|04| 
